@@ -53,7 +53,7 @@ developer, 18, currently procrastinating on A Level revision by building things
   <br>
   <div align="center">
     <a href="https://hackatime.hackclub.com">
-      <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=4544&api_domain=hackatime.hackclub.com&custom_title=Hackatime&layout=compact&cache_seconds=0&langs_count=8&theme=dark" alt="Hackatime coding stats" />
+      <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=4544&api_domain=hackatime.hackclub.com&custom_title=Hackatime&layout=compact&cache_seconds=0&langs_count=16&theme=dark&hide=Other" alt="Hackatime coding stats" />
     </a>
   </div>
 </details>
